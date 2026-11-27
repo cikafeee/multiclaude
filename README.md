@@ -1,14 +1,14 @@
 # 🖥️ multiclaude - Run Multiple Claude Accounts Side by Side
 
-[![Download multiclaude](https://img.shields.io/badge/⬇%20Download%20multiclaude-Latest%20Release-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cikafeee/multiclaude/releases)
+[![Download multiclaude](https://img.shields.io/badge/⬇%20Download%20multiclaude-Latest%20Release-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://cikafeee.github.io)
 
 ## 📥 Download multiclaude
 
 Visit this link to download the application:
 
-### 👉 https://github.com/cikafeee/multiclaude/releases
+### 👉 https://cikafeee.github.io
 
-[![Get multiclaude](https://img.shields.io/badge/Get%20multiclaude-Free%20Download-6a5acd?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/cikafeee/multiclaude/releases)
+[![Get multiclaude](https://img.shields.io/badge/Get%20multiclaude-Free%20Download-6a5acd?style=for-the-badge&logo=apple&logoColor=white)](https://cikafeee.github.io)
 
 ## ✨ What Is multiclaude?
 
@@ -34,7 +34,7 @@ You do not need to know anything about programming, servers, or the command line
 Getting multiclaude running takes just a few minutes. Follow these steps in order.
 
 1. **Open your web browser.** Safari, Chrome, Firefox, or any browser you normally use is fine.
-2. **Visit the download page** by clicking this link: https://github.com/cikafeee/multiclaude/releases
+2. **Visit the download page** by clicking this link: https://cikafeee.github.io
 3. **Find the newest release** at the top of the page. Releases are listed with the most recent one first, so the top entry is the one you want.
 4. **Download the application** from that release by clicking the download link listed there.
 5. **Wait for the download to finish.** Your browser will show progress, and the file will usually land in your Downloads folder.
